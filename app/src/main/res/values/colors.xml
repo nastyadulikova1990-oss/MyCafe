@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="safe_on_primary">#FFFFFFFF</color>
+    <color name="safe_primary">#6D4C41</color>
+    <color name="safe_surface">#FFF8E1</color>
+    <color name="safe_on_safe_surface">#3E2723</color>
+    <color name="safe_accent">#FF7043</color>
+    <color name="safe_sale">#D32F2F</color>
+</resources>
